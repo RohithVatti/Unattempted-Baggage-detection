@@ -1,0 +1,4 @@
+timestamp_iso,video_time_sec,track_id,object_class,confidence,stationary_sec,unattended_sec,nearest_person_px,bbox_x1,bbox_y1,bbox_x2,bbox_y2,snapshot_path
+2026-11-11T12:53:03.173461,39.24,3,backpack,0.7,30.0,32.2,inf,344,368,403,423,alerts\alert_20261111_125303_id3_backpack.jpg
+2026-11-11T12:57:28.712022,39.24,3,backpack,0.7,30.0,32.2,inf,344,368,403,423,alerts\alert_20261111_125728_id3_backpack.jpg
+2026-11-16T08:19:03.812804,39.24,3,backpack,0.7,30.0,32.2,inf,344,368,403,423,alerts\alert_20261116_081903_id3_backpack.jpg
